@@ -33,6 +33,6 @@
 |  | Persona | Extracts a persona, fits it, vets posts. |
 |  | Ping | GM for every community conversation. |
 
-[Make a game](https://coggs.ai/make) · [Enter the Arena](https://coggs.ai/arena)
+[Make](https://coggs.ai/make) · [Enter the Arena](https://coggs.ai/arena)
 
-[coggs.ai](https://coggs.ai) · [Docs](https://coggs.ai/docs/) · [daedalgames.com](https://daedalgames.com) · [Blog](https://coggs.ai/blog/en/) · [LinkedIn](https://www.linkedin.com/company/daedalgames/) · ping@daedal.games
+[coggs.ai](https://coggs.ai) · [Docs](https://coggs.ai/docs/) · [daedalgames.com](https://daedalgames.com) · [Blog](https://coggs.ai/blog/) · [LinkedIn](https://www.linkedin.com/company/daedalgames/) · ping@daedal.games
